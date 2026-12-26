@@ -8,6 +8,7 @@ solved in Jupyter notebooks with the answers (outputs) included.
 | Week | Topic | Contents |
 |------|-------|----------|
 | [Week 1](week-1/) | Python for Data Analysis — NumPy, Pandas, Basic Data Cleaning | [Practice Questions](week-1/01_practice_questions.ipynb) · [Student Marks Project](week-1/02_week_1_student_marks_project.ipynb) |
+| [Week 2](week-2/) | Data Visualization — Matplotlib, Seaborn, Plotly | [Practice Questions](week-2/01_practice_questions.ipynb) · [COVID-19 EDA Project](week-2/02_week_2_covid19_eda_project.ipynb) |
 
 ## How to run
 
@@ -17,5 +18,5 @@ jupyter notebook
 ```
 
 Then open any `.ipynb` file inside the week's folder and run the cells
-from top to bottom. The dataset for Week 1 is included in the `week-1`
+from top to bottom. The datasets for each week are included in that week's
 folder, so the notebooks run without any extra download.
